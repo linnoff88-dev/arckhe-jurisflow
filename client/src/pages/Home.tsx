@@ -150,7 +150,7 @@ export default function Home() {
                 {loadingMetrics ? "..." : metrics?.upcomingHearings || 0}
               </div>
               <p className="text-xs text-muted-foreground mt-1">
-                Conciliação, Instrução e Julgamento
+                Conciliaçêo, Instruçêo e Julgamento
               </p>
             </CardContent>
           </Card>
@@ -187,7 +187,7 @@ export default function Home() {
                   Próximos Prazos & Audiências
                 </CardTitle>
                 <CardDescription className="text-xs mt-0.5">
-                  Itens prioritários que demandam ação do escritório
+                  Itens prioritários que demandam açêo do escritório
                 </CardDescription>
               </div>
               <Button

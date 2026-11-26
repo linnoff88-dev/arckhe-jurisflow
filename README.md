@@ -1,4 +1,4 @@
-﻿# JurisFlow
+ï»¿# JurisFlow
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -6,39 +6,39 @@
 </div>
 
 
-**ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
+**ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
 [![JurisFlow](guia/assets/banner.jpg)](https://inematds.github.io/jurisflow/guia/)
 
-## ðŸ“– Guia de uso
+## ê°Å¸ââ Guia de uso
 
 Guia completo (landing + passo a passo): **https://inematds.github.io/jurisflow/guia/**
 
-Sistema de gestÃ£o para escritÃ³rio de advocacia â€” ERP/CRM jurÃ­dico com assistente de IA.
+Sistema de gestêÂ£o para escritêÂ³rio de advocacia ê¢â¬â ERP/CRM jurêÂ­dico com assistente de IA.
 
-## MÃ³dulos
+## MêÂ³dulos
 
-| MÃ³dulo | O que faz |
+| MêÂ³dulo | O que faz |
 | --- | --- |
-| Painel Geral | Indicadores de clientes, processos ativos, prazos, audiÃªncias, receitas, despesas e saldo |
-| Clientes | Cadastro PF/PJ, CPF/CNPJ, contatos, endereÃ§o, profissÃ£o, estado civil, observaÃ§Ãµes e status |
-| Processos | NÃºmero CNJ, tribunal, vara, comarca, Ã¡rea jurÃ­dica, fase, parte contrÃ¡ria, valor da causa e status |
-| Andamentos | MovimentaÃ§Ãµes dentro dos processos, com marcaÃ§Ã£o de movimentaÃ§Ãµes importantes |
-| Atendimentos | Triagem de novos clientes por WhatsApp, presencial, vÃ­deo, telefone, e-mail |
-| Agenda & Prazos | Prazos fatais, audiÃªncias, reuniÃµes, perÃ­cias e diligÃªncias |
-| Tarefas | GestÃ£o interna: prioridade, responsÃ¡vel, prazo e status |
-| Financeiro | Receitas, despesas, honorÃ¡rios, custas, vencimentos, pagamentos e fluxo financeiro |
-| Documentos | Modelos jurÃ­dicos: petiÃ§Ãµes, procuraÃ§Ãµes, contratos, notificaÃ§Ãµes |
-| Assistente JurÃ­dico IA | GeraÃ§Ã£o e anÃ¡lise de conteÃºdo jurÃ­dico via LLM |
+| Painel Geral | Indicadores de clientes, processos ativos, prazos, audiêÂªncias, receitas, despesas e saldo |
+| Clientes | Cadastro PF/PJ, CPF/CNPJ, contatos, endereêÂ§o, profissêÂ£o, estado civil, observaêÂ§êÂµes e status |
+| Processos | NêÂºmero CNJ, tribunal, vara, comarca, êÂ¡rea jurêÂ­dica, fase, parte contrêÂ¡ria, valor da causa e status |
+| Andamentos | MovimentaêÂ§êÂµes dentro dos processos, com marcaêÂ§êÂ£o de movimentaêÂ§êÂµes importantes |
+| Atendimentos | Triagem de novos clientes por WhatsApp, presencial, vêÂ­deo, telefone, e-mail |
+| Agenda & Prazos | Prazos fatais, audiêÂªncias, reuniêÂµes, perêÂ­cias e diligêÂªncias |
+| Tarefas | GestêÂ£o interna: prioridade, responsêÂ¡vel, prazo e status |
+| Financeiro | Receitas, despesas, honorêÂ¡rios, custas, vencimentos, pagamentos e fluxo financeiro |
+| Documentos | Modelos jurêÂ­dicos: petiêÂ§êÂµes, procuraêÂ§êÂµes, contratos, notificaêÂ§êÂµes |
+| Assistente JurêÂ­dico IA | GeraêÂ§êÂ£o e anêÂ¡lise de conteêÂºdo jurêÂ­dico via LLM |
 
-Fases do processo: **Inicial â†’ InstruÃ§Ã£o â†’ DecisÃ£o â†’ Recurso â†’ ExecuÃ§Ã£o â†’ Arquivado**
+Fases do processo: **Inicial ê¢â â InstruêÂ§êÂ£o ê¢â â DecisêÂ£o ê¢â â Recurso ê¢â â ExecuêÂ§êÂ£o ê¢â â Arquivado**
 Status: **Ativo / Suspenso / Em acordo / Ganho / Perdido / Arquivado**
 
-## Assistente JurÃ­dico IA
+## Assistente JurêÂ­dico IA
 
-Trabalha com Direito Brasileiro (CPC, CPP, CLT, ConstituiÃ§Ã£o Federal, CÃ³digo Civil, CDC, STF, STJ, TST) e cobre seis operaÃ§Ãµes: minuta de petiÃ§Ã£o, anÃ¡lise de jurisprudÃªncia, cÃ¡lculo de prazo, resumo de andamento, notificaÃ§Ã£o extrajudicial e contrato de honorÃ¡rios.
+Trabalha com Direito Brasileiro (CPC, CPP, CLT, ConstituiêÂ§êÂ£o Federal, CêÂ³digo Civil, CDC, STF, STJ, TST) e cobre seis operaêÂ§êÂµes: minuta de petiêÂ§êÂ£o, anêÂ¡lise de jurisprudêÂªncia, cêÂ¡lculo de prazo, resumo de andamento, notificaêÂ§êÂ£o extrajudicial e contrato de honorêÂ¡rios.
 
-> âš ï¸ NÃ£o hÃ¡, hoje, fonte jurÃ­dica verificadora conectada ao modelo. Toda citaÃ§Ã£o de lei ou jurisprudÃªncia produzida pela IA **precisa ser conferida** antes do uso.
+> ê¢Å¡Â ê¯Â¸Â NêÂ£o hêÂ¡, hoje, fonte jurêÂ­dica verificadora conectada ao modelo. Toda citaêÂ§êÂ£o de lei ou jurisprudêÂªncia produzida pela IA **precisa ser conferida** antes do uso.
 
 ## Stack
 
@@ -61,15 +61,15 @@ pnpm dev                 # http://localhost:3000
 
 Outros scripts: `pnpm build`, `pnpm start`, `pnpm check` (typecheck), `pnpm test` (vitest), `pnpm format`.
 
-## Modo demonstraÃ§Ã£o
+## Modo demonstraêÂ§êÂ£o
 
-O botÃ£o **"Gerar Dados Exemplo"** no menu popula o sistema com clientes, processos, audiÃªncias, tarefas, lanÃ§amentos financeiros e documentos â€” Ãºtil para demo comercial sem cadastrar nada Ã  mÃ£o.
+O botêÂ£o **"Gerar Dados Exemplo"** no menu popula o sistema com clientes, processos, audiêÂªncias, tarefas, lanêÂ§amentos financeiros e documentos ê¢â¬â êÂºtil para demo comercial sem cadastrar nada êÂ  mêÂ£o.
 
-## EstÃ¡gio atual
+## EstêÂ¡gio atual
 
-MVP funcional. Ainda **nÃ£o** implementados: integraÃ§Ã£o com tribunais, captura automÃ¡tica de movimentaÃ§Ãµes CNJ, publicaÃ§Ãµes do DiÃ¡rio Oficial, jurisprudÃªncia em tempo real, RAG com documentos do escritÃ³rio, assinatura digital, export DOCX/PDF, integraÃ§Ãµes WhatsApp/Gmail/Google Calendar, OCR, permissÃµes avanÃ§adas de equipe, auditoria detalhada, multiescritÃ³rio, cobranÃ§a PIX/boleto e automaÃ§Ã£o de prazos.
+MVP funcional. Ainda **nêÂ£o** implementados: integraêÂ§êÂ£o com tribunais, captura automêÂ¡tica de movimentaêÂ§êÂµes CNJ, publicaêÂ§êÂµes do DiêÂ¡rio Oficial, jurisprudêÂªncia em tempo real, RAG com documentos do escritêÂ³rio, assinatura digital, export DOCX/PDF, integraêÂ§êÂµes WhatsApp/Gmail/Google Calendar, OCR, permissêÂµes avanêÂ§adas de equipe, auditoria detalhada, multiescritêÂ³rio, cobranêÂ§a PIX/boleto e automaêÂ§êÂ£o de prazos.
 
-## LicenÃ§a
+## LicenêÂ§a
 
 MIT
 

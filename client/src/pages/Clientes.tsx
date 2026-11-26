@@ -116,7 +116,7 @@ export default function Clientes() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!formData.name) {
-      toast.error("Informe o nome completo ou razão social");
+      toast.error("Informe o nome completo ou razêo social");
       return;
     }
     createMutation.mutate(formData);
@@ -130,10 +130,10 @@ export default function Clientes() {
           <div>
             <h1 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-white flex items-center gap-2">
               <Users className="h-6 w-6 text-amber-500" />
-              Gestão de Clientes & Partes
+              Gestêo de Clientes & Partes
             </h1>
             <p className="text-xs text-muted-foreground mt-1">
-              Cadastro de pessoas físicas e jurídicas, qualificação completa e histórico de relacionamento
+              Cadastro de pessoas físicas e jurídicas, qualificaçêo completa e histórico de relacionamento
             </p>
           </div>
 
@@ -173,7 +173,7 @@ export default function Clientes() {
               <div>
                 <p className="font-semibold text-sm">Nenhum cliente cadastrado</p>
                 <p className="text-xs text-muted-foreground mt-0.5">
-                  Comece cadastrando seu primeiro cliente ou carregue os dados de demonstração.
+                  Comece cadastrando seu primeiro cliente ou carregue os dados de demonstraçêo.
                 </p>
               </div>
               <Button
@@ -210,7 +210,7 @@ export default function Clientes() {
                             {client.name}
                           </h3>
                           <span className="text-[11px] text-muted-foreground font-mono">
-                            {client.cpfCnpj || (isPF ? "CPF não informado" : "CNPJ não informado")}
+                            {client.cpfCnpj || (isPF ? "CPF nêo informado" : "CNPJ nêo informado")}
                           </span>
                         </div>
                       </div>
@@ -278,7 +278,7 @@ export default function Clientes() {
                 Cadastrar Novo Cliente
               </DialogTitle>
               <DialogDescription className="text-xs">
-                Preencha os dados de qualificação para procurações, contratos de honorários e petições.
+                Preencha os dados de qualificaçêo para procurações, contratos de honorários e petições.
               </DialogDescription>
             </DialogHeader>
 
@@ -301,7 +301,7 @@ export default function Clientes() {
                 </div>
 
                 <div className="sm:col-span-2 space-y-1">
-                  <Label className="text-xs">Nome Completo / Razão Social *</Label>
+                  <Label className="text-xs">Nome Completo / Razêo Social *</Label>
                   <Input
                     required
                     placeholder="Ex: Maria Pereira da Silva"
@@ -323,7 +323,7 @@ export default function Clientes() {
                   />
                 </div>
                 <div className="space-y-1">
-                  <Label className="text-xs">{formData.type === "PF" ? "RG / Órgão Emissor" : "Inscrição Estadual"}</Label>
+                  <Label className="text-xs">{formData.type === "PF" ? "RG / Órgêo Emissor" : "Inscriçêo Estadual"}</Label>
                   <Input
                     placeholder="Ex: 12.345.678-9 SSP/SP"
                     value={formData.rgIe}
@@ -367,7 +367,7 @@ export default function Clientes() {
               {formData.type === "PF" && (
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                   <div className="space-y-1">
-                    <Label className="text-xs">Profissão</Label>
+                    <Label className="text-xs">Profissêo</Label>
                     <Input
                       placeholder="Ex: Engenheiro(a)"
                       value={formData.occupation}
@@ -409,7 +409,7 @@ export default function Clientes() {
                 <div className="space-y-1">
                   <Label className="text-xs">Cidade</Label>
                   <Input
-                    placeholder="São Paulo"
+                    placeholder="Sêo Paulo"
                     value={formData.addressCity}
                     onChange={(e) => setFormData({ ...formData, addressCity: e.target.value })}
                     className="h-8 text-xs"

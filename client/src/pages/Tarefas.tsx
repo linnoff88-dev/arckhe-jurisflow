@@ -118,7 +118,7 @@ export default function Tarefas() {
   const columns = [
     { id: "a_fazer", label: "A Fazer" },
     { id: "em_andamento", label: "Em Andamento" },
-    { id: "revisao", label: "Revisão / Conferência" },
+    { id: "revisao", label: "Revisêo / Conferência" },
     { id: "concluida", label: "Concluída" },
   ];
 
@@ -130,10 +130,10 @@ export default function Tarefas() {
           <div>
             <h1 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-white flex items-center gap-2">
               <CheckSquare className="h-6 w-6 text-amber-500" />
-              Quadro de Tarefas & Delegação Jurídica
+              Quadro de Tarefas & Delegaçêo Jurídica
             </h1>
             <p className="text-xs text-muted-foreground mt-1">
-              Organização Kanban de peças a redigir, protocolos pendentes, pesquisas jurisprudenciais e rotinas do escritório
+              Organizaçêo Kanban de peças a redigir, protocolos pendentes, pesquisas jurisprudenciais e rotinas do escritório
             </p>
           </div>
 
@@ -299,7 +299,7 @@ export default function Tarefas() {
                 <Label className="text-xs">Título da Tarefa *</Label>
                 <Input
                   required
-                  placeholder="Ex: Redigir razões de apelação e juntar guia de preparo"
+                  placeholder="Ex: Redigir razões de apelaçêo e juntar guia de preparo"
                   value={formData.title}
                   onChange={(e) => setFormData({ ...formData, title: e.target.value })}
                   className="h-8 text-xs"
@@ -337,9 +337,9 @@ export default function Tarefas() {
               </div>
 
               <div className="space-y-1">
-                <Label className="text-xs">Descrição / Instruções</Label>
+                <Label className="text-xs">Descriçêo / Instruções</Label>
                 <Textarea
-                  placeholder="Orientações detalhadas para a elaboração ou execução da tarefa..."
+                  placeholder="Orientações detalhadas para a elaboraçêo ou execuçêo da tarefa..."
                   value={formData.description}
                   onChange={(e) => setFormData({ ...formData, description: e.target.value })}
                   className="text-xs min-h-[70px]"

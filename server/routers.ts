@@ -10,7 +10,7 @@ import * as db from "./db";
 export const appRouter = router({
   system: systemRouter,
 
-  // Autenticação
+  // Autenticaçêo
   auth: router({
     me: publicProcedure.query((opts) => opts.ctx.user),
     logout: publicProcedure.mutation(({ ctx }) => {
@@ -54,7 +54,7 @@ export const appRouter = router({
     }),
   }),
 
-  // Gestão de Clientes
+  // Gestêo de Clientes
   clients: router({
     list: protectedProcedure
       .input(z.object({ search: z.string().optional() }).optional())
@@ -63,7 +63,7 @@ export const appRouter = router({
       }),
     getById: protectedProcedure.input(z.object({ id: z.number() })).query(async ({ input }) => {
       const client = await db.getClientById(input.id);
-      if (!client) throw new TRPCError({ code: "NOT_FOUND", message: "Cliente não encontrado" });
+      if (!client) throw new TRPCError({ code: "NOT_FOUND", message: "Cliente nêo encontrado" });
       return client;
     }),
     create: protectedProcedure
@@ -131,7 +131,7 @@ export const appRouter = router({
     }),
   }),
 
-  // Gestão de Processos
+  // Gestêo de Processos
   lawsuits: router({
     list: protectedProcedure
       .input(
@@ -149,7 +149,7 @@ export const appRouter = router({
       }),
     getById: protectedProcedure.input(z.object({ id: z.number() })).query(async ({ input }) => {
       const lawsuit = await db.getLawsuitById(input.id);
-      if (!lawsuit) throw new TRPCError({ code: "NOT_FOUND", message: "Processo não encontrado" });
+      if (!lawsuit) throw new TRPCError({ code: "NOT_FOUND", message: "Processo nêo encontrado" });
       return lawsuit;
     }),
     create: protectedProcedure
@@ -210,7 +210,7 @@ export const appRouter = router({
         z.object({
           lawsuitId: z.number(),
           title: z.string().min(2, "Título é obrigatório"),
-          description: z.string().min(2, "Descrição é obrigatória"),
+          description: z.string().min(2, "Descriçêo é obrigatória"),
           movementDate: z.date().optional(),
           isImportant: z.boolean().default(false),
         })
@@ -374,7 +374,7 @@ export const appRouter = router({
     }),
   }),
 
-  // Gestão Financeira
+  // Gestêo Financeira
   financial: router({
     list: protectedProcedure
       .input(
@@ -395,7 +395,7 @@ export const appRouter = router({
           lawsuitId: z.number().optional(),
           type: z.enum(["receita", "despesa"]),
           category: z.string().min(2, "Categoria obrigatória"),
-          description: z.string().min(3, "Descrição obrigatória"),
+          description: z.string().min(3, "Descriçêo obrigatória"),
           amount: z.string().min(1, "Valor obrigatório"),
           dueDate: z.date(),
           paymentDate: z.date().optional(),
@@ -499,10 +499,10 @@ export const appRouter = router({
       )
       .mutation(async ({ input }) => {
         const systemPrompt = `Você é o Assistente Jurídico Inteligente do JurisFlow, especializado em Direito Brasileiro (CPC, CPP, CLT, CF/88, CC, CDC e jurisprudência dos Tribunais Superiores STF/STJ/TST).
-Responda com rigor técnico, fundamentação jurídica clara, artigos de lei pertinentes e modelos prontos para uso prático pelo advogado.
+Responda com rigor técnico, fundamentaçêo jurídica clara, artigos de lei pertinentes e modelos prontos para uso prático pelo advogado.
 Formate a resposta de forma elegante em Markdown com títulos, listas e citações.`;
 
-        const userMessage = `Ação solicitada: ${input.actionType}
+        const userMessage = `Açêo solicitada: ${input.actionType}
 Detalhes do caso/demanda: ${input.prompt}
 ${input.contextData ? `Contexto adicional: ${input.contextData}` : ""}`;
 
@@ -514,17 +514,17 @@ ${input.contextData ? `Contexto adicional: ${input.contextData}` : ""}`;
             ],
           });
           return {
-            content: response.choices[0]?.message?.content || "Não foi possível gerar a resposta jurídica no momento.",
+            content: response.choices[0]?.message?.content || "Nêo foi possível gerar a resposta jurídica no momento.",
           };
         } catch (error: any) {
           return {
-            content: `**Parecer Jurídico Preliminar (Modo Offline/Simulado):**\n\nCom base na solicitação sobre "${input.prompt}", recomenda-se atentar aos prazos do art. 219 do CPC (contagem em dias úteis) e juntar a procuração 'ad judicia et extra' com poderes específicos. Para elaboração da peça, estruture os Fatos, Fundamentos Jurídicos e Pedidos com valor da causa liquidado.`,
+            content: `**Parecer Jurídico Preliminar (Modo Offline/Simulado):**\n\nCom base na solicitaçêo sobre "${input.prompt}", recomenda-se atentar aos prazos do art. 219 do CPC (contagem em dias úteis) e juntar a procuraçêo 'ad judicia et extra' com poderes específicos. Para elaboraçêo da peça, estruture os Fatos, Fundamentos Jurídicos e Pedidos com valor da causa liquidado.`,
           };
         }
       }),
   }),
 
-  // Povoamento de dados de demonstração (Seed para o advogado ter o sistema 100% pronto e preenchido)
+  // Povoamento de dados de demonstraçêo (Seed para o advogado ter o sistema 100% pronto e preenchido)
   seedDemoData: protectedProcedure.mutation(async ({ ctx }) => {
     // 1. Criar clientes exemplo
     const c1 = await db.createClient({
@@ -537,10 +537,10 @@ ${input.contextData ? `Contexto adicional: ${input.contextData}` : ""}`;
       whatsapp: "(11) 98765-4321",
       occupation: "Engenheira Civil",
       maritalStatus: "Casada",
-      addressCity: "São Paulo",
+      addressCity: "Sêo Paulo",
       addressState: "SP",
       status: "ativo",
-      notes: "Cliente com ação trabalhista e de direito imobiliário.",
+      notes: "Cliente com açêo trabalhista e de direito imobiliário.",
     });
 
     const c2 = await db.createClient({
@@ -551,7 +551,7 @@ ${input.contextData ? `Contexto adicional: ${input.contextData}` : ""}`;
       email: "contato@techsolutions.com.br",
       phone: "(11) 3344-5566",
       whatsapp: "(11) 99887-1122",
-      occupation: "Tecnologia da Informação",
+      occupation: "Tecnologia da Informaçêo",
       addressCity: "Campinas",
       addressState: "SP",
       status: "ativo",
@@ -571,7 +571,7 @@ ${input.contextData ? `Contexto adicional: ${input.contextData}` : ""}`;
       addressCity: "Rio de Janeiro",
       addressState: "RJ",
       status: "prospecto",
-      notes: "Consulta sobre partilha de bens e dissolução societária.",
+      notes: "Consulta sobre partilha de bens e dissoluçêo societária.",
     });
 
     // 2. Criar Processos
@@ -590,12 +590,12 @@ ${input.contextData ? `Contexto adicional: ${input.contextData}` : ""}`;
       opposingLawyer: "Dr. Roberto Macedo (OAB/SP 88.990)",
       estimatedValue: "185000.00",
       status: "ativo",
-      notes: "Ação de rescisão contratual c/c restituição de valores pagos e indenização por atraso na entrega de imóvel.",
+      notes: "Açêo de rescisêo contratual c/c restituiçêo de valores pagos e indenizaçêo por atraso na entrega de imóvel.",
     });
 
     await db.addLawsuitMovement({
       lawsuitId: l1.id,
-      title: "Designação de Audiência de Instrução e Julgamento",
+      title: "Designaçêo de Audiência de Instruçêo e Julgamento",
       description: "Audiência telepresencial pautada para oitiva de testemunhas e depoimento pessoal.",
       movementDate: new Date(),
       isImportant: true,
@@ -606,18 +606,18 @@ ${input.contextData ? `Contexto adicional: ${input.contextData}` : ""}`;
       clientId: c2.id,
       responsibleUserId: ctx.user.id,
       cnjNumber: "0010892-44.2025.5.02.0045",
-      title: "TechSolutions Ltda x Ex-Colaborador João Pereira",
+      title: "TechSolutions Ltda x Ex-Colaborador Joêo Pereira",
       area: "Trabalhista",
       court: "TRT-2",
-      judicialDistrict: "São Paulo",
+      judicialDistrict: "Sêo Paulo",
       courtDivision: "45ª Vara do Trabalho",
       phase: "recurso",
       roleInLawsuit: "reu",
-      opposingParty: "João Pereira",
+      opposingParty: "Joêo Pereira",
       opposingLawyer: "Dra. Patrícia Lima (OAB/SP 145.220)",
       estimatedValue: "42000.00",
       status: "ativo",
-      notes: "Interposição de Recurso Ordinário com pedido de efeito suspensivo.",
+      notes: "Interposiçêo de Recurso Ordinário com pedido de efeito suspensivo.",
     });
 
     // 3. Prazos e Eventos de Agenda
@@ -634,8 +634,8 @@ ${input.contextData ? `Contexto adicional: ${input.contextData}` : ""}`;
       lawsuitId: l1.id,
       clientId: c1.id,
       type: "prazo_fatal",
-      title: "Manifestação sobre laudo pericial contábil",
-      description: "Prazo de 15 dias úteis (art. 477, § 1º do CPC) para impugnação ao laudo da perícia.",
+      title: "Manifestaçêo sobre laudo pericial contábil",
+      description: "Prazo de 15 dias úteis (art. 477, § 1º do CPC) para impugnaçêo ao laudo da perícia.",
       startAt: tomorrow,
       deadlineType: "dias_uteis",
       status: "urgente",
@@ -646,7 +646,7 @@ ${input.contextData ? `Contexto adicional: ${input.contextData}` : ""}`;
       lawsuitId: l1.id,
       clientId: c1.id,
       type: "audiencia",
-      title: "Audiência de Instrução e Julgamento (Virtual)",
+      title: "Audiência de Instruçêo e Julgamento (Virtual)",
       description: "Sala virtual Microsoft Teams do TJSP. Link nos autos.",
       startAt: nextWeek,
       deadlineType: "horario_especifico",
@@ -661,8 +661,8 @@ ${input.contextData ? `Contexto adicional: ${input.contextData}` : ""}`;
       clientName: "Carlos Eduardo Oliveira",
       clientContact: "(21) 99123-8877",
       channel: "videoconferencia",
-      subject: "Consulta inicial sobre Dissolução de Sociedade Empresária",
-      description: "Sócio minoritário com divergências graves de gestão na holding familiar.",
+      subject: "Consulta inicial sobre Dissoluçêo de Sociedade Empresária",
+      description: "Sócio minoritário com divergências graves de gestêo na holding familiar.",
       legalArea: "Direito Empresarial / Societário",
       status: "agendado",
       scheduledAt: tomorrow,
@@ -727,18 +727,18 @@ ${input.contextData ? `Contexto adicional: ${input.contextData}` : ""}`;
     // 7. Modelos de Documentos
     await db.createLegalDocument({
       userId: ctx.user.id,
-      title: "Modelo - Procuração Ad Judicia et Extra (Geral)",
+      title: "Modelo - Procuraçêo Ad Judicia et Extra (Geral)",
       category: "procuracao",
       isTemplate: true,
-      content: `PROCURAÇÃO AD JUDICIA ET EXTRA
+      content: `PROCURAÇêO AD JUDICIA ET EXTRA
 
-OUTORGANTE: [NOME DO CLIENTE], [nacionalidade], [estado civil], [profissão], portador(a) do RG nº [RG], inscrito(a) no CPF/CNPJ sob o nº [CPF/CNPJ], residente e domiciliado(a) na [endereço completo].
+OUTORGANTE: [NOME DO CLIENTE], [nacionalidade], [estado civil], [profissêo], portador(a) do RG nº [RG], inscrito(a) no CPF/CNPJ sob o nº [CPF/CNPJ], residente e domiciliado(a) na [endereço completo].
 
 OUTORGADO: [NOME DO ADVOGADO], brasileiro, casado/solteiro, advogado inscrito na OAB sob o nº [NÚMERO DA OAB]/[UF], com escritório profissional localizado em [endereço do escritório], onde recebe notificações e intimações.
 
-PODERES: Pelo presente instrumento particular de procuração, o(a) Outorgante nomeia e constitui o Outorgado seu bastante procurador, outorgando-lhe amplos poderes para o foro em geral, conferidos pela cláusula "ad judicia et extra", em qualquer Juízo, Instância ou Tribunal, podendo propor contra quem de direito as ações competentes e defendê-lo(a) nas contrárias, seguindo umas e outras até final decisão, usando dos recursos legais e acompanhando-os.
+PODERES: Pelo presente instrumento particular de procuraçêo, o(a) Outorgante nomeia e constitui o Outorgado seu bastante procurador, outorgando-lhe amplos poderes para o foro em geral, conferidos pela cláusula "ad judicia et extra", em qualquer Juízo, Instância ou Tribunal, podendo propor contra quem de direito as ações competentes e defendê-lo(a) nas contrárias, seguindo umas e outras até final decisêo, usando dos recursos legais e acompanhando-os.
 
-PODERES ESPECÍFICOS: Confere ainda poderes especiais para confessar, reconhecer a procedência do pedido, transigir, desistir, renunciar ao direito sobre o qual se funda a ação, receber, dar quitação, firmar compromissos e acordos, substabelecer com ou sem reserva de iguais poderes.
+PODERES ESPECÍFICOS: Confere ainda poderes especiais para confessar, reconhecer a procedência do pedido, transigir, desistir, renunciar ao direito sobre o qual se funda a açêo, receber, dar quitaçêo, firmar compromissos e acordos, substabelecer com ou sem reserva de iguais poderes.
 
 [CIDADE/UF], [DATA].
 
@@ -749,7 +749,7 @@ Outorgante`,
 
     await db.createLegalDocument({
       userId: ctx.user.id,
-      title: "Modelo - Contrato de Prestação de Serviços Advocatícios",
+      title: "Modelo - Contrato de Prestaçêo de Serviços Advocatícios",
       category: "contrato_honorarios",
       isTemplate: true,
       content: `CONTRATO DE HONORÁRIOS ADVOCATÍCIOS
@@ -759,7 +759,7 @@ CONTRATANTE: [NOME DO CLIENTE], CPF/CNPJ: [CPF/CNPJ].
 CONTRATADO: [NOME DO ADVOGADO / SOCIEDADE DE ADVOGADOS], OAB [UF] [Nº].
 
 CLÁUSULA PRIMEIRA - DO OBJETO:
-O Contratado obriga-se a prestar assistência jurídica ao Contratante para a propositura e acompanhamento de [Ação/Demanda Judicial ou Extrajudicial], até a instância final.
+O Contratado obriga-se a prestar assistência jurídica ao Contratante para a propositura e acompanhamento de [Açêo/Demanda Judicial ou Extrajudicial], até a instância final.
 
 CLÁUSULA SEGUNDA - DOS HONORÁRIOS:
 Pelos serviços pactuados, o Contratante pagará ao Contratado a quantia de:
@@ -767,13 +767,13 @@ a) Honorários Iniciais (Pró-labore): R$ [VALOR], divididos em [Nº] parcelas;
 b) Honorários de Êxito (Quota Litis): o percentual de 20% (vinte por cento) sobre o proveito econômico obtido ao final da demanda.
 
 CLÁUSULA TERCEIRA - DAS CUSTAS E DESPESAS:
-Todas as custas processuais, emolumentos, perícias, certidões e despesas com diligências correrão por conta exclusiva do Contratante.
+Todas as custas processuais, emolumentos, perícias, certidões e despesas com diligências correrêo por conta exclusiva do Contratante.
 
 E por estarem justos e contratados, firmam o presente.
 [CIDADE/UF], [DATA].`,
     });
 
-    return { success: true, message: "Dados de demonstração gerados com sucesso!" };
+    return { success: true, message: "Dados de demonstraçêo gerados com sucesso!" };
   }),
 });
 

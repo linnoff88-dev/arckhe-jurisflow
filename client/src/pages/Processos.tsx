@@ -146,7 +146,7 @@ export default function Processos() {
       return;
     }
     if (!formData.cnjNumber || !formData.title) {
-      toast.error("Número CNJ e Título são obrigatórios");
+      toast.error("Número CNJ e Título sêo obrigatórios");
       return;
     }
     createMutation.mutate({
@@ -159,7 +159,7 @@ export default function Processos() {
     e.preventDefault();
     if (!selectedLawsuitId) return;
     if (!movementData.title || !movementData.description) {
-      toast.error("Preencha título e descrição do andamento");
+      toast.error("Preencha título e descriçêo do andamento");
       return;
     }
     movementMutation.mutate({
@@ -189,10 +189,10 @@ export default function Processos() {
           <div>
             <h1 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-white flex items-center gap-2">
               <Scale className="h-6 w-6 text-amber-500" />
-              Gestão de Processos Judiciais & Administrativos
+              Gestêo de Processos Judiciais & Administrativos
             </h1>
             <p className="text-xs text-muted-foreground mt-1">
-              Acompanhamento de autos digitais, numeração CNJ, movimentações, tribunal e fases processuais
+              Acompanhamento de autos digitais, numeraçêo CNJ, movimentações, tribunal e fases processuais
             </p>
           </div>
 
@@ -226,11 +226,11 @@ export default function Processos() {
                   </SelectTrigger>
                   <SelectContent>
                     <SelectItem value="todas">Todas as Fases</SelectItem>
-                    <SelectItem value="inicial">Petição Inicial</SelectItem>
-                    <SelectItem value="instrucao">Instrução / Provas</SelectItem>
-                    <SelectItem value="decisao">Decisão / Sentença</SelectItem>
+                    <SelectItem value="inicial">Petiçêo Inicial</SelectItem>
+                    <SelectItem value="instrucao">Instruçêo / Provas</SelectItem>
+                    <SelectItem value="decisao">Decisêo / Sentença</SelectItem>
                     <SelectItem value="recurso">Recurso / Tribunal</SelectItem>
-                    <SelectItem value="execucao">Cumprimento / Execução</SelectItem>
+                    <SelectItem value="execucao">Cumprimento / Execuçêo</SelectItem>
                     <SelectItem value="arquivado">Arquivado</SelectItem>
                   </SelectContent>
                 </Select>
@@ -324,7 +324,7 @@ export default function Processos() {
                         <div>
                           <span className="text-[10px] block text-slate-400">Cliente (Parte)</span>
                           <span className="font-medium text-slate-700 dark:text-slate-300 truncate block">
-                            {item.clientName || "Não vinculado"}
+                            {item.clientName || "Nêo vinculado"}
                           </span>
                         </div>
                         <div>
@@ -388,7 +388,7 @@ export default function Processos() {
                       <span className="font-medium">{lawsuitDetail.area}</span>
                     </div>
                     <div className="flex justify-between">
-                      <span className="text-muted-foreground">Posição Processual:</span>
+                      <span className="text-muted-foreground">Posiçêo Processual:</span>
                       <span className="font-medium uppercase">{lawsuitDetail.roleInLawsuit}</span>
                     </div>
                     {lawsuitDetail.opposingParty && (
@@ -517,7 +517,7 @@ export default function Processos() {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div className="space-y-1">
-                  <Label className="text-xs">Número CNJ (Padrão Nacional) *</Label>
+                  <Label className="text-xs">Número CNJ (Padrêo Nacional) *</Label>
                   <Input
                     required
                     placeholder="0001234-56.2026.8.26.0100"
@@ -527,10 +527,10 @@ export default function Processos() {
                   />
                 </div>
                 <div className="space-y-1">
-                  <Label className="text-xs">Título / Ação Sumária *</Label>
+                  <Label className="text-xs">Título / Açêo Sumária *</Label>
                   <Input
                     required
-                    placeholder="Ex: Ação de Cobrança c/c Danos Morais"
+                    placeholder="Ex: Açêo de Cobrança c/c Danos Morais"
                     value={formData.title}
                     onChange={(e) => setFormData({ ...formData, title: e.target.value })}
                     className="h-8 text-xs"
@@ -562,7 +562,7 @@ export default function Processos() {
                 </div>
 
                 <div className="space-y-1">
-                  <Label className="text-xs">Tribunal / Órgão</Label>
+                  <Label className="text-xs">Tribunal / Órgêo</Label>
                   <Input
                     placeholder="Ex: TJSP, TRT-2, TRF-3"
                     value={formData.court}
@@ -594,10 +594,10 @@ export default function Processos() {
                     </SelectTrigger>
                     <SelectContent>
                       <SelectItem value="inicial">Inicial</SelectItem>
-                      <SelectItem value="instrucao">Instrução</SelectItem>
-                      <SelectItem value="decisao">Decisão / Sentença</SelectItem>
+                      <SelectItem value="instrucao">Instruçêo</SelectItem>
+                      <SelectItem value="decisao">Decisêo / Sentença</SelectItem>
                       <SelectItem value="recurso">Recurso</SelectItem>
-                      <SelectItem value="execucao">Execução</SelectItem>
+                      <SelectItem value="execucao">Execuçêo</SelectItem>
                     </SelectContent>
                   </Select>
                 </div>
@@ -694,16 +694,16 @@ export default function Processos() {
                 Lançar Andamento Processual
               </DialogTitle>
               <DialogDescription className="text-xs">
-                Registre uma publicação no Diário de Justiça, despacho judicial ou protocolo de petição.
+                Registre uma publicaçêo no Diário de Justiça, despacho judicial ou protocolo de petiçêo.
               </DialogDescription>
             </DialogHeader>
 
             <form onSubmit={handleMovementSubmit} className="space-y-3 py-2">
               <div className="space-y-1">
-                <Label className="text-xs">Título da Movimentação *</Label>
+                <Label className="text-xs">Título da Movimentaçêo *</Label>
                 <Input
                   required
-                  placeholder="Ex: Juntada de Petição de Manifestação"
+                  placeholder="Ex: Juntada de Petiçêo de Manifestaçêo"
                   value={movementData.title}
                   onChange={(e) => setMovementData({ ...movementData, title: e.target.value })}
                   className="h-8 text-xs"
@@ -711,10 +711,10 @@ export default function Processos() {
               </div>
 
               <div className="space-y-1">
-                <Label className="text-xs">Descrição / Texto da Publicação *</Label>
+                <Label className="text-xs">Descriçêo / Texto da Publicaçêo *</Label>
                 <Textarea
                   required
-                  placeholder="Cole aqui o teor da publicação do DJE ou resumo do despacho..."
+                  placeholder="Cole aqui o teor da publicaçêo do DJE ou resumo do despacho..."
                   value={movementData.description}
                   onChange={(e) => setMovementData({ ...movementData, description: e.target.value })}
                   className="text-xs min-h-[90px]"

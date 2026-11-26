@@ -67,24 +67,24 @@ export default function AssistenteIA() {
 
   const templates = [
     {
-      title: "Petição Inicial Trabalhista",
+      title: "Petiçêo Inicial Trabalhista",
       type: "minuta_peticao",
-      prompt: "Cliente trabalhou como analista de logística de 2022 a 2025, cumpria 2 horas extras diárias sem remuneração e foi demitido sem justa causa sem receber o aviso prévio indenizado. Redigir minuta de Reclamação Trabalhista.",
+      prompt: "Cliente trabalhou como analista de logística de 2022 a 2025, cumpria 2 horas extras diárias sem remuneraçêo e foi demitido sem justa causa sem receber o aviso prévio indenizado. Redigir minuta de Reclamaçêo Trabalhista.",
     },
     {
-      title: "Impugnação à Contestação (Cível)",
+      title: "Impugnaçêo à Contestaçêo (Cível)",
       type: "minuta_peticao",
-      prompt: "Ação de indenização por atraso na entrega de imóvel. Construtora alegou caso fortuito e força maior devido a chuvas e falta de mão de obra. Rebater os argumentos com base na súmula 161 do TJSP e CDC.",
+      prompt: "Açêo de indenizaçêo por atraso na entrega de imóvel. Construtora alegou caso fortuito e força maior devido a chuvas e falta de mêo de obra. Rebater os argumentos com base na súmula 161 do TJSP e CDC.",
     },
     {
-      title: "Notificação Extrajudicial por Inadimplemento",
+      title: "Notificaçêo Extrajudicial por Inadimplemento",
       type: "notificacao_extrajudicial",
       prompt: "Locatário comercial em atraso com os alugueres dos últimos 3 meses no valor total de R$ 18.000,00. Conceder prazo de 15 dias para purga da mora sob pena de despejo c/c cobrança.",
     },
     {
       title: "Análise de Jurisprudência (Dano Moral Bancário)",
       type: "analise_jurisprudencia",
-      prompt: "Quais os entendimentos consolidados do STJ sobre descontos indevidos de empréstimo consignado não contratado na aposentadoria de consumidor idoso (Tema 1061)?",
+      prompt: "Quais os entendimentos consolidados do STJ sobre descontos indevidos de empréstimo consignado nêo contratado na aposentadoria de consumidor idoso (Tema 1061)?",
     },
   ];
 
@@ -99,7 +99,7 @@ export default function AssistenteIA() {
               Assistente Jurídico Inteligente (IA Especializada)
             </h1>
             <p className="text-xs text-muted-foreground mt-1">
-              Redação de minutas de petições, recursos, notificações, contratos, cálculo de prazos e pareceres em Direito Brasileiro
+              Redaçêo de minutas de petições, recursos, notificações, contratos, cálculo de prazos e pareceres em Direito Brasileiro
             </p>
           </div>
         </div>
@@ -126,7 +126,7 @@ export default function AssistenteIA() {
           ))}
         </div>
 
-        {/* Formulário de Requisição + Área de Resultado */}
+        {/* Formulário de Requisiçêo + Área de Resultado */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
           {/* Parâmetros do Pedido */}
           <Card className="lg:col-span-5 border-slate-200 dark:border-slate-800 shadow-sm">
@@ -142,14 +142,14 @@ export default function AssistenteIA() {
             <CardContent className="p-4 space-y-4">
               <form onSubmit={handleGenerate} className="space-y-3">
                 <div className="space-y-1">
-                  <Label className="text-xs">Tipo de Ação da IA</Label>
+                  <Label className="text-xs">Tipo de Açêo da IA</Label>
                   <Select value={actionType} onValueChange={(val: any) => setActionType(val)}>
                     <SelectTrigger className="h-8 text-xs">
                       <SelectValue placeholder="Selecione" />
                     </SelectTrigger>
                     <SelectContent>
-                      <SelectItem value="minuta_peticao">Minuta de Petição / Peça Processual</SelectItem>
-                      <SelectItem value="notificacao_extrajudicial">Notificação Extrajudicial</SelectItem>
+                      <SelectItem value="minuta_peticao">Minuta de Petiçêo / Peça Processual</SelectItem>
+                      <SelectItem value="notificacao_extrajudicial">Notificaçêo Extrajudicial</SelectItem>
                       <SelectItem value="contrato_honorarios">Contrato de Honorários Personalizado</SelectItem>
                       <SelectItem value="analise_jurisprudencia">Pesquisa & Análise de Jurisprudência</SelectItem>
                       <SelectItem value="calculo_prazo">Cálculo & Contagem de Prazo Fatal</SelectItem>
@@ -159,7 +159,7 @@ export default function AssistenteIA() {
                 </div>
 
                 <div className="space-y-1">
-                  <Label className="text-xs">Fatos do Caso / Solicitação *</Label>
+                  <Label className="text-xs">Fatos do Caso / Solicitaçêo *</Label>
                   <Textarea
                     required
                     placeholder="Descreva quem é o cliente, o que aconteceu, datas relevantes, valores e o que se pretende pedir..."
@@ -170,7 +170,7 @@ export default function AssistenteIA() {
                 </div>
 
                 <div className="space-y-1">
-                  <Label className="text-xs">Legislação ou Contexto Adicional (Opcional)</Label>
+                  <Label className="text-xs">Legislaçêo ou Contexto Adicional (Opcional)</Label>
                   <Input
                     placeholder="Ex: Art. 186 do CC, Tema 971 do STJ, CLT etc."
                     value={contextData}
@@ -187,7 +187,7 @@ export default function AssistenteIA() {
                   {aiMutation.isPending ? (
                     <>
                       <Loader2 className="h-4 w-4 animate-spin" />
-                      Elaborando Fundamentação Jurídica...
+                      Elaborando Fundamentaçêo Jurídica...
                     </>
                   ) : (
                     <>
@@ -246,7 +246,7 @@ export default function AssistenteIA() {
                     Pronto para redigir peças e analisar casos
                   </p>
                   <p className="text-xs text-muted-foreground mt-1">
-                    Preencha o formulário ao lado ou selecione um caso de exemplo para que o assistente gere a fundamentação, súmulas e pedidos pertinentes.
+                    Preencha o formulário ao lado ou selecione um caso de exemplo para que o assistente gere a fundamentaçêo, súmulas e pedidos pertinentes.
                   </p>
                 </div>
               </Card>

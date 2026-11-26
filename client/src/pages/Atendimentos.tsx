@@ -99,7 +99,7 @@ export default function Atendimentos() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!formData.clientName || !formData.subject) {
-      toast.error("Nome do cliente e assunto são obrigatórios");
+      toast.error("Nome do cliente e assunto sêo obrigatórios");
       return;
     }
     createMutation.mutate({
@@ -348,7 +348,7 @@ export default function Atendimentos() {
                       <SelectItem value="whatsapp">WhatsApp / Online</SelectItem>
                       <SelectItem value="videoconferencia">Videoconferência (Meet/Teams)</SelectItem>
                       <SelectItem value="presencial">Presencial no Escritório</SelectItem>
-                      <SelectItem value="telefone">Ligação Telefônica</SelectItem>
+                      <SelectItem value="telefone">Ligaçêo Telefônica</SelectItem>
                       <SelectItem value="email">E-mail</SelectItem>
                     </SelectContent>
                   </Select>
@@ -369,7 +369,7 @@ export default function Atendimentos() {
                 <Label className="text-xs">Assunto Principal *</Label>
                 <Input
                   required
-                  placeholder="Ex: Demissão sem justa causa e horas extras"
+                  placeholder="Ex: Demissêo sem justa causa e horas extras"
                   value={formData.subject}
                   onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
                   className="h-8 text-xs"

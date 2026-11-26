@@ -103,7 +103,7 @@ export default function Agenda() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!formData.title || !formData.startAtDate) {
-      toast.error("Título e data fatal são obrigatórios");
+      toast.error("Título e data fatal sêo obrigatórios");
       return;
     }
 
@@ -193,7 +193,7 @@ export default function Agenda() {
               <div>
                 <p className="font-semibold text-sm">Nenhum compromisso registrado</p>
                 <p className="text-xs text-muted-foreground mt-0.5">
-                  Cadastre um prazo fatal, audiência ou reunião com cliente.
+                  Cadastre um prazo fatal, audiência ou reuniêo com cliente.
                 </p>
               </div>
               <Button
@@ -352,9 +352,9 @@ export default function Agenda() {
                       <SelectValue placeholder="Tipo" />
                     </SelectTrigger>
                     <SelectContent>
-                      <SelectItem value="prazo_fatal">Prazo Fatal (Manifestação/Recurso)</SelectItem>
-                      <SelectItem value="audiencia">Audiência (Instrução/Conciliação)</SelectItem>
-                      <SelectItem value="reuniao">Reunião com Cliente</SelectItem>
+                      <SelectItem value="prazo_fatal">Prazo Fatal (Manifestaçêo/Recurso)</SelectItem>
+                      <SelectItem value="audiencia">Audiência (Instruçêo/Conciliaçêo)</SelectItem>
+                      <SelectItem value="reuniao">Reuniêo com Cliente</SelectItem>
                       <SelectItem value="pericia">Perícia Médica / Técnica</SelectItem>
                       <SelectItem value="diligencia">Diligência / Despacho com Juiz</SelectItem>
                       <SelectItem value="outro">Outro Compromisso</SelectItem>
@@ -384,7 +384,7 @@ export default function Agenda() {
                 <Label className="text-xs">Título do Prazo / Evento *</Label>
                 <Input
                   required
-                  placeholder="Ex: Contestação à Ação Revisional"
+                  placeholder="Ex: Contestaçêo à Açêo Revisional"
                   value={formData.title}
                   onChange={(e) => setFormData({ ...formData, title: e.target.value })}
                   className="h-8 text-xs"
@@ -424,9 +424,9 @@ export default function Agenda() {
               </div>
 
               <div className="space-y-1">
-                <Label className="text-xs">Descrição e Orientações</Label>
+                <Label className="text-xs">Descriçêo e Orientações</Label>
                 <Textarea
-                  placeholder="Detalhes da intimação, fundamentos ou instruções para testemunhas..."
+                  placeholder="Detalhes da intimaçêo, fundamentos ou instruções para testemunhas..."
                   value={formData.description}
                   onChange={(e) => setFormData({ ...formData, description: e.target.value })}
                   className="text-xs min-h-[70px]"

@@ -92,7 +92,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
               JurisFlow <span className="text-xs px-2 py-0.5 rounded-full bg-amber-500/20 text-amber-400 font-normal">Advocacia</span>
             </h1>
             <p className="text-sm text-slate-400 mt-2">
-              Plataforma Completa de Gestão Jurídica, Atendimento e Processos. Conecte-se para acessar o escritório digital.
+              Plataforma Completa de Gestêo Jurídica, Atendimento e Processos. Conecte-se para acessar o escritório digital.
             </p>
           </div>
           <Button
@@ -153,7 +153,7 @@ function DashboardLayoutContent({ children, setSidebarWidth }: DashboardLayoutCo
       utils.documents.invalidate();
     },
     onError: (err) => {
-      toast.error("Erro ao gerar dados de demonstração: " + err.message);
+      toast.error("Erro ao gerar dados de demonstraçêo: " + err.message);
     },
   });
 
@@ -202,7 +202,7 @@ function DashboardLayoutContent({ children, setSidebarWidth }: DashboardLayoutCo
               <button
                 onClick={toggleSidebar}
                 className="h-8 w-8 flex items-center justify-center hover:bg-slate-800 rounded-lg transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-ring shrink-0 text-slate-400 hover:text-white"
-                aria-label="Alternar navegação"
+                aria-label="Alternar navegaçêo"
               >
                 <PanelLeft className="h-4 w-4" />
               </button>
@@ -216,7 +216,7 @@ function DashboardLayoutContent({ children, setSidebarWidth }: DashboardLayoutCo
                       JurisFlow
                     </span>
                     <span className="text-[10px] text-amber-400/90 font-medium leading-tight">
-                      Gestão Jurídica
+                      Gestêo Jurídica
                     </span>
                   </div>
                 </div>
@@ -294,7 +294,7 @@ function DashboardLayoutContent({ children, setSidebarWidth }: DashboardLayoutCo
               <DropdownMenuContent align="end" className="w-56 bg-slate-900 border-slate-800 text-slate-200">
                 <DropdownMenuLabel className="font-semibold text-white">Minha Conta</DropdownMenuLabel>
                 <div className="px-2 py-1.5 text-xs text-slate-400">
-                  Função: {user?.role === "admin" ? "Sócio / Administrador" : "Advogado"}
+                  Funçêo: {user?.role === "admin" ? "Sócio / Administrador" : "Advogado"}
                 </div>
                 <DropdownMenuSeparator className="bg-slate-800" />
                 <DropdownMenuItem

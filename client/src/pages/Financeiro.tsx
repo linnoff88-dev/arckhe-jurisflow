@@ -107,7 +107,7 @@ export default function Financeiro() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!formData.description || !formData.amount || !formData.dueDate) {
-      toast.error("Preencha descrição, valor e data de vencimento");
+      toast.error("Preencha descriçêo, valor e data de vencimento");
       return;
     }
 
@@ -156,7 +156,7 @@ export default function Financeiro() {
           <div>
             <h1 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-white flex items-center gap-2">
               <DollarSign className="h-6 w-6 text-amber-500" />
-              Gestão Financeira & Honorários
+              Gestêo Financeira & Honorários
             </h1>
             <p className="text-xs text-muted-foreground mt-1">
               Honorários pró-labore, êxito (quota litis), custas judiciais, mensalidades e fluxo de caixa do escritório
@@ -261,7 +261,7 @@ export default function Financeiro() {
             <table className="w-full text-left text-xs">
               <thead className="bg-slate-100 dark:bg-slate-800/60 text-slate-700 dark:text-slate-300 font-semibold border-b border-slate-200 dark:border-slate-800">
                 <tr>
-                  <th className="p-3">Tipo / Descrição</th>
+                  <th className="p-3">Tipo / Descriçêo</th>
                   <th className="p-3">Categoria</th>
                   <th className="p-3">Cliente</th>
                   <th className="p-3">Vencimento</th>
@@ -397,7 +397,7 @@ export default function Financeiro() {
                     <SelectContent>
                       <SelectItem value="pix">PIX</SelectItem>
                       <SelectItem value="boleto">Boleto Bancário</SelectItem>
-                      <SelectItem value="cartao">Cartão de Crédito</SelectItem>
+                      <SelectItem value="cartao">Cartêo de Crédito</SelectItem>
                       <SelectItem value="transferencia">TED / DOC</SelectItem>
                       <SelectItem value="dinheiro">Dinheiro em Espécie</SelectItem>
                     </SelectContent>
@@ -417,7 +417,7 @@ export default function Financeiro() {
               </div>
 
               <div className="space-y-1">
-                <Label className="text-xs">Descrição do Lançamento *</Label>
+                <Label className="text-xs">Descriçêo do Lançamento *</Label>
                 <Input
                   required
                   placeholder="Ex: Parcela 1/2 Contrato Honorários - Mariana Santos"

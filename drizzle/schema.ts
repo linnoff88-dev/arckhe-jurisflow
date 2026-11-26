@@ -35,7 +35,7 @@ export const clients = mysqlTable("clients", {
   email: varchar("email", { length: 255 }),
   phone: varchar("phone", { length: 50 }),
   whatsapp: varchar("whatsapp", { length: 50 }),
-  occupation: varchar("occupation", { length: 150 }), // Profissão ou Ramo de Atividade
+  occupation: varchar("occupation", { length: 150 }), // Profissêo ou Ramo de Atividade
   maritalStatus: varchar("maritalStatus", { length: 50 }), // Estado civil
   nationality: varchar("nationality", { length: 80 }).default("Brasileiro(a)"),
   addressStreet: varchar("addressStreet", { length: 255 }),
@@ -89,7 +89,7 @@ export const lawsuits = mysqlTable("lawsuits", {
   cnjNumber: varchar("cnjNumber", { length: 50 }).notNull(), // Ex: 0001234-56.2026.8.26.0100
   title: varchar("title", { length: 255 }).notNull(),
   area: varchar("area", { length: 100 }).notNull(), // Cível, Trabalhista, Família, etc.
-  court: varchar("court", { length: 150 }).notNull(), // Tribunal/Órgão (ex: TJSP, TRT-2, TRF-3, STJ)
+  court: varchar("court", { length: 150 }).notNull(), // Tribunal/Órgêo (ex: TJSP, TRT-2, TRF-3, STJ)
   judicialDistrict: varchar("judicialDistrict", { length: 150 }), // Comarca / Foro
   courtDivision: varchar("courtDivision", { length: 150 }), // Vara (ex: 2ª Vara Cível)
   phase: mysqlEnum("phase", ["inicial", "instrucao", "decisao", "recurso", "execucao", "arquivado"]).default("inicial").notNull(),
@@ -172,7 +172,7 @@ export type Task = typeof tasks.$inferSelect;
 export type InsertTask = typeof tasks.$inferInsert;
 
 /**
- * Gestão Financeira (Honorários, Despesas, Custas Processuais e Fluxo de Caixa)
+ * Gestêo Financeira (Honorários, Despesas, Custas Processuais e Fluxo de Caixa)
  */
 export const financialTransactions = mysqlTable("financial_transactions", {
   id: int("id").autoincrement().primaryKey(),

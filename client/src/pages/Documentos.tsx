@@ -84,7 +84,7 @@ export default function Documentos() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!formData.title || !formData.content) {
-      toast.error("Título e conteúdo do documento são obrigatórios");
+      toast.error("Título e conteúdo do documento sêo obrigatórios");
       return;
     }
     createMutation.mutate(formData);
@@ -290,7 +290,7 @@ export default function Documentos() {
                 Criar Modelo ou Documento Jurídico
               </DialogTitle>
               <DialogDescription className="text-xs">
-                Salve minutas padrão para utilizar rapidamente com clientes e processos.
+                Salve minutas padrêo para utilizar rapidamente com clientes e processos.
               </DialogDescription>
             </DialogHeader>
 
@@ -300,7 +300,7 @@ export default function Documentos() {
                   <Label className="text-xs">Título do Documento *</Label>
                   <Input
                     required
-                    placeholder="Ex: Modelo - Procuração Ad Judicia Geral"
+                    placeholder="Ex: Modelo - Procuraçêo Ad Judicia Geral"
                     value={formData.title}
                     onChange={(e) => setFormData({ ...formData, title: e.target.value })}
                     className="h-8 text-xs"
@@ -317,14 +317,14 @@ export default function Documentos() {
                       <SelectValue placeholder="Categoria" />
                     </SelectTrigger>
                     <SelectContent>
-                      <SelectItem value="procuracao">Procuração Ad Judicia</SelectItem>
+                      <SelectItem value="procuracao">Procuraçêo Ad Judicia</SelectItem>
                       <SelectItem value="contrato_honorarios">Contrato de Honorários</SelectItem>
-                      <SelectItem value="declaracao_hipossuficiencia">Declaração de Hipossuficiência (Justiça Gratuita)</SelectItem>
-                      <SelectItem value="peticao_inicial">Petição Inicial</SelectItem>
-                      <SelectItem value="contestacao">Contestação</SelectItem>
-                      <SelectItem value="recurso">Recurso / Agravo / Apelação</SelectItem>
+                      <SelectItem value="declaracao_hipossuficiencia">Declaraçêo de Hipossuficiência (Justiça Gratuita)</SelectItem>
+                      <SelectItem value="peticao_inicial">Petiçêo Inicial</SelectItem>
+                      <SelectItem value="contestacao">Contestaçêo</SelectItem>
+                      <SelectItem value="recurso">Recurso / Agravo / Apelaçêo</SelectItem>
                       <SelectItem value="termo_acordo">Termo de Acordo Extrajudicial</SelectItem>
-                      <SelectItem value="notificacao_extrajudicial">Notificação Extrajudicial</SelectItem>
+                      <SelectItem value="notificacao_extrajudicial">Notificaçêo Extrajudicial</SelectItem>
                       <SelectItem value="outro">Outro Documento</SelectItem>
                     </SelectContent>
                   </Select>
