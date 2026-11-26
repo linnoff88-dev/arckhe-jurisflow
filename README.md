@@ -8,11 +8,11 @@
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
-[![JurisFlow](guia/assets/banner.jpg)](https://inematds.github.io/jurisflow/guia/)
+[![JurisFlow](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
 
 ## ê°Å¸ââ Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/jurisflow/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-/guia/**
 
 Sistema de gestêÂ£o para escritêÂ³rio de advocacia ê¢â¬â ERP/CRM jurêÂ­dico com assistente de IA.
 
