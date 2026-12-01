@@ -1,44 +1,38 @@
-ï»¿# JurisFlow
+# JurisFlow
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
+[![JurisFlow](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-jurisflow/guia/)
 
-**ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
+## 📖 Guia de uso
 
-[![JurisFlow](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-jurisflow/guia/**
 
-## ê°Å¸ââ Guia de uso
+Sistema de gestão para escritório de advocacia — ERP/CRM jurídico com assistente de IA.
 
-Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-/guia/**
+## Módulos
 
-Sistema de gestêÂ£o para escritêÂ³rio de advocacia ê¢â¬â ERP/CRM jurêÂ­dico com assistente de IA.
-
-## MêÂ³dulos
-
-| MêÂ³dulo | O que faz |
+| Módulo | O que faz |
 | --- | --- |
-| Painel Geral | Indicadores de clientes, processos ativos, prazos, audiêÂªncias, receitas, despesas e saldo |
-| Clientes | Cadastro PF/PJ, CPF/CNPJ, contatos, endereêÂ§o, profissêÂ£o, estado civil, observaêÂ§êÂµes e status |
-| Processos | NêÂºmero CNJ, tribunal, vara, comarca, êÂ¡rea jurêÂ­dica, fase, parte contrêÂ¡ria, valor da causa e status |
-| Andamentos | MovimentaêÂ§êÂµes dentro dos processos, com marcaêÂ§êÂ£o de movimentaêÂ§êÂµes importantes |
-| Atendimentos | Triagem de novos clientes por WhatsApp, presencial, vêÂ­deo, telefone, e-mail |
-| Agenda & Prazos | Prazos fatais, audiêÂªncias, reuniêÂµes, perêÂ­cias e diligêÂªncias |
-| Tarefas | GestêÂ£o interna: prioridade, responsêÂ¡vel, prazo e status |
-| Financeiro | Receitas, despesas, honorêÂ¡rios, custas, vencimentos, pagamentos e fluxo financeiro |
-| Documentos | Modelos jurêÂ­dicos: petiêÂ§êÂµes, procuraêÂ§êÂµes, contratos, notificaêÂ§êÂµes |
-| Assistente JurêÂ­dico IA | GeraêÂ§êÂ£o e anêÂ¡lise de conteêÂºdo jurêÂ­dico via LLM |
+| Painel Geral | Indicadores de clientes, processos ativos, prazos, audiências, receitas, despesas e saldo |
+| Clientes | Cadastro PF/PJ, CPF/CNPJ, contatos, endereço, profissão, estado civil, observações e status |
+| Processos | Número CNJ, tribunal, vara, comarca, área jurídica, fase, parte contrária, valor da causa e status |
+| Andamentos | Movimentações dentro dos processos, com marcação de movimentações importantes |
+| Atendimentos | Triagem de novos clientes por WhatsApp, presencial, vídeo, telefone, e-mail |
+| Agenda & Prazos | Prazos fatais, audiências, reuniões, perícias e diligências |
+| Tarefas | Gestão interna: prioridade, responsável, prazo e status |
+| Financeiro | Receitas, despesas, honorários, custas, vencimentos, pagamentos e fluxo financeiro |
+| Documentos | Modelos jurídicos: petições, procurações, contratos, notificações |
+| Assistente Jurídico IA | Geração e análise de conteúdo jurídico via LLM |
 
-Fases do processo: **Inicial ê¢â â InstruêÂ§êÂ£o ê¢â â DecisêÂ£o ê¢â â Recurso ê¢â â ExecuêÂ§êÂ£o ê¢â â Arquivado**
+Fases do processo: **Inicial → Instrução → Decisão → Recurso → Execução → Arquivado**
 Status: **Ativo / Suspenso / Em acordo / Ganho / Perdido / Arquivado**
 
-## Assistente JurêÂ­dico IA
+## Assistente Jurídico IA
 
-Trabalha com Direito Brasileiro (CPC, CPP, CLT, ConstituiêÂ§êÂ£o Federal, CêÂ³digo Civil, CDC, STF, STJ, TST) e cobre seis operaêÂ§êÂµes: minuta de petiêÂ§êÂ£o, anêÂ¡lise de jurisprudêÂªncia, cêÂ¡lculo de prazo, resumo de andamento, notificaêÂ§êÂ£o extrajudicial e contrato de honorêÂ¡rios.
+Trabalha com Direito Brasileiro (CPC, CPP, CLT, Constituição Federal, Código Civil, CDC, STF, STJ, TST) e cobre seis operações: minuta de petição, análise de jurisprudência, cálculo de prazo, resumo de andamento, notificação extrajudicial e contrato de honorários.
 
-> ê¢Å¡Â ê¯Â¸Â NêÂ£o hêÂ¡, hoje, fonte jurêÂ­dica verificadora conectada ao modelo. Toda citaêÂ§êÂ£o de lei ou jurisprudêÂªncia produzida pela IA **precisa ser conferida** antes do uso.
+> ⚠️ Não há, hoje, fonte jurídica verificadora conectada ao modelo. Toda citação de lei ou jurisprudência produzida pela IA **precisa ser conferida** antes do uso.
 
 ## Stack
 
@@ -61,21 +55,14 @@ pnpm dev                 # http://localhost:3000
 
 Outros scripts: `pnpm build`, `pnpm start`, `pnpm check` (typecheck), `pnpm test` (vitest), `pnpm format`.
 
-## Modo demonstraêÂ§êÂ£o
+## Modo demonstração
 
-O botêÂ£o **"Gerar Dados Exemplo"** no menu popula o sistema com clientes, processos, audiêÂªncias, tarefas, lanêÂ§amentos financeiros e documentos ê¢â¬â êÂºtil para demo comercial sem cadastrar nada êÂ  mêÂ£o.
+O botão **"Gerar Dados Exemplo"** no menu popula o sistema com clientes, processos, audiências, tarefas, lançamentos financeiros e documentos — útil para demo comercial sem cadastrar nada à mão.
 
-## EstêÂ¡gio atual
+## Estágio atual
 
-MVP funcional. Ainda **nêÂ£o** implementados: integraêÂ§êÂ£o com tribunais, captura automêÂ¡tica de movimentaêÂ§êÂµes CNJ, publicaêÂ§êÂµes do DiêÂ¡rio Oficial, jurisprudêÂªncia em tempo real, RAG com documentos do escritêÂ³rio, assinatura digital, export DOCX/PDF, integraêÂ§êÂµes WhatsApp/Gmail/Google Calendar, OCR, permissêÂµes avanêÂ§adas de equipe, auditoria detalhada, multiescritêÂ³rio, cobranêÂ§a PIX/boleto e automaêÂ§êÂ£o de prazos.
+MVP funcional. Ainda **não** implementados: integração com tribunais, captura automática de movimentações CNJ, publicações do Diário Oficial, jurisprudência em tempo real, RAG com documentos do escritório, assinatura digital, export DOCX/PDF, integrações WhatsApp/Gmail/Google Calendar, OCR, permissões avançadas de equipe, auditoria detalhada, multiescritório, cobrança PIX/boleto e automação de prazos.
 
-## LicenêÂ§a
+## Licença
 
 MIT
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>

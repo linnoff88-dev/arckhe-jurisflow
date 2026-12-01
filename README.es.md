@@ -2,11 +2,11 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![JurisFlow](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![JurisFlow](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-jurisflow/guia/es/)
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-jurisflow/guia/es/**
 
 Sistema de gestión para bufetes de abogados: ERP/CRM jurídico con asistente de IA.
 
