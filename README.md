@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![JurisFlow](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-jurisflow/guia/)
+[![JurisFlow](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-jurisflow/guia/index.html)
 
 ## 📖 Guia de uso
 
